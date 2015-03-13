@@ -1,4 +1,4 @@
-Welcome to the csc421-chan-arun-hong-kwang-kian wiki!
+# Our CSC421 NLP project :)
 
 This project is our small project which is an assignment for CSC421 course.
 
